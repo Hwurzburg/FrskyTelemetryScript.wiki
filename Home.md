@@ -8,6 +8,6 @@
  |GSpd|Ground Speed [m/s]|Custom|0830|4|Speed (m/s)|1|
  |Hdg|Compass heading [deg]|Custom|0840|4|Heading (°)|1|
  |Tmp1|Flight mode|Custom|0410|5|DegC|0|
- |Tmp2|GPS status = ap_sat_visible*10) + ap_fixtype|Custom|0400|5|DegC|0|
+ |Tmp2|GPS status = sats*10 + fixtype|Custom|0400|5|DegC|0|
  |Fuel|Remaining batt %|Custom|0600|0|Raw|0|
 
