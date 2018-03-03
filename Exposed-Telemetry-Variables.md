@@ -1,3 +1,5 @@
+The script exposes to OpenTX the following variables via the [setTelemetryValue()](https://opentx.gitbooks.io/opentx-2-2-lua-reference-guide/general/setTelemetryValue.html) function
+
 |Parameter|Description|Type|ID|Instance|Unit of Measure|Precision
  |---|---|---|---|---|---|---|
  |Alt|Altitude [m]|Custom|0100|1|Meters (m)|1|
@@ -11,3 +13,5 @@
  |Tmp2|GPS status = sats*10 + fixtype|Custom|0400|5|DegC|0|
  |Fuel|Remaining batt %|Custom|0600|0|Raw|0|
 
+These variables need to be discovered by running "discover new sensors" in the model telemetry page.
+ 
