@@ -1,5 +1,5 @@
 First select the blue theme by following 
-[this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/Exposed-Telemetry-Variables)
+[this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12)
 
 then from the model page long press [MDL]
 
