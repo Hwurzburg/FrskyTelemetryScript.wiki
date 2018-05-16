@@ -17,3 +17,5 @@ presss [ENCODER] to choose theme
 press [PAGE] to toggle theme and [ENCODER] to confirm
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/x10theme5.png)
+
+[RTN] to go back to model page in blue theme
