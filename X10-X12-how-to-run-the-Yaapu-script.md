@@ -8,10 +8,8 @@ press [PAGE] to select the telemetry page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step1b.PNG)
 
-run sensor discovery to get the GPS sensor
+run sensor discovery to get the GPS sensor, press [RTN] to go back to model page
 
-
-press [RTN] and go back to model page
 long press [SYS]
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step1.PNG)
