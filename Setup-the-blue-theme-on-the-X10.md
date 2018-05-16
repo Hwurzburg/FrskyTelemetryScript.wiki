@@ -1,4 +1,5 @@
 From the model page
+
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/x10theme1.png)
 
 long press [TELE]
