@@ -14,4 +14,7 @@ The script exposes to OpenTX the following variables via the [setTelemetryValue(
  |Fuel|Remaining batt %|Custom|0600|0|Raw|0|
 
 These variables need to be discovered by running "discover new sensors" in the model telemetry page.
+On the Horus this variables need to be created manually, discovery will not work
+
+[x10 sensors]
  
