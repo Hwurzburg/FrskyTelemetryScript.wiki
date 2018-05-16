@@ -1,4 +1,4 @@
-First select the blue theme
+First select the blue theme by following 
 
 then from the model page long press [MDL]
 
@@ -22,5 +22,6 @@ browse to script folder
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step3.PNG)
 
+and execute the yaapux script
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step4.PNG)
