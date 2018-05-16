@@ -1,4 +1,5 @@
 First select the blue theme by following 
+[this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/Exposed-Telemetry-Variables)
 
 then from the model page long press [MDL]
 
