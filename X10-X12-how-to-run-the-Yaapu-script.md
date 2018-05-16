@@ -12,16 +12,17 @@ run sensor discovery to get the GPS sensor
 
 
 press [RTN] and go back to model page
-
-
 long press [SYS]
-![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step2.PNG)
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step1.PNG)
 
 press [PAGE]
-![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step3.PNG)
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step2.PNG)
 
 browse to script folder
 
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step3.PNG)
 
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step4.PNG)
