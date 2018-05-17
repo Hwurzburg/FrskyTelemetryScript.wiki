@@ -37,8 +37,8 @@ Sensor Ids (from betaflight for MSP over Frsky)
 1. FSSP_SENSOR_ID2 = 0x0D,
 1. FSSP_SENSOR_ID3 = 0x34,
 1. FSSP_SENSOR_ID4 = 0x67
-// there are 32 ID's polled by smartport master
-// remaining 3 bits are crc (according to comments in openTx code)
+
+there are 32 ID's polled by smartport master, remaining 3 bits are crc (according to comments in openTx code)
 
 
 |ID|description|
