@@ -72,3 +72,36 @@ there are 32 ID's polled by smartport master, remaining 3 bits are crc (accordin
 |0xBA|// Physical ID 27 - Temp|
 |0x1B|// Physical ID 28 - Fuel (ArduPilot/Betaflight)|
 
+
+From OpenTX frsky.h, line 189 - 17/5/2018
+
+
+```// Default sensor data IDs (Physical IDs + CRC)
+#define DATA_ID_VARIO             0x00 // 0
+#define DATA_ID_FLVSS             0xA1 // 1
+#define DATA_ID_FAS               0x22 // 2
+#define DATA_ID_GPS               0x83 // 3
+#define DATA_ID_RPM               0xE4 // 4
+#define DATA_ID_SP2UH             0x45 // 5
+#define DATA_ID_SP2UR             0xC6 // 6
+```
+
+From OpenTX frsky_sport.cpp, line 260 - 17/5/2018
+
+```
+#if defined(LUA)
+  else if (primId == 0x32) {
+    if (luaInputTelemetryFifo && luaInputTelemetryFifo->hasSpace(sizeof(SportTelemetryPacket))) {
+      SportTelemetryPacket luaPacket;
+      luaPacket.physicalId = physicalId;
+      luaPacket.primId = primId;
+      luaPacket.dataId = id;
+      luaPacket.value = data;
+      for (uint8_t i=0; i<sizeof(SportTelemetryPacket); i++) {
+        luaInputTelemetryFifo->push(luaPacket.raw[i]);
+      }
+    }
+  }
+#endif
+```
+
