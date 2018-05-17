@@ -1,5 +1,3 @@
-from https://www.ordinoscope.net/static/frsky-arduino/FrskySP/doc/html/index.html
-
 It's a master/slave protocol.
 The RX sends a poll packet every 12ms (4bytes)
 
