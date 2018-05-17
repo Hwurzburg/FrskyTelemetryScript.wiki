@@ -22,7 +22,7 @@ If no data can be transmitted (no refresh), the sensor answers by an empty packe
 |4|value|
 |1|CRC|
 
-Types (from betaflight for MSP over Frsky)
+byte[0] types (from betaflight for MSP over Frsky)
 * FSSP_DATA_FRAME = 0x10 (Standard Frsky sensor Frame, OpenTX passes to LUA sensor_logical_ID:0x5000-0x50FF)
 * FSSP_MSPC_FRAME_SMARTPORT = 0x30, // MSP client frame
 * FSSP_MSPC_FRAME_FPORT = 0x31, // MSP client frame
