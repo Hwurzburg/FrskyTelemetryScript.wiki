@@ -55,3 +55,17 @@ byte(s)	descrption
 |0x39|// Physical ID 26 - Power Box|
 |0xBA|// Physical ID 27 - Temp|
 |0x1B|// Physical ID 28 - Fuel (ArduPilot/Betaflight)|
+
+    FSSP_DATA_FRAME = 0x10,
+    FSSP_MSPC_FRAME_SMARTPORT = 0x30, // MSP client frame
+    FSSP_MSPC_FRAME_FPORT = 0x31, // MSP client frame
+    FSSP_MSPS_FRAME = 0x32, // MSP server frame
+
+    // ID of sensor. Must be something that is polled by FrSky RX
+    FSSP_SENSOR_ID1 = 0x1B,
+    FSSP_SENSOR_ID2 = 0x0D,
+    FSSP_SENSOR_ID3 = 0x34,
+    FSSP_SENSOR_ID4 = 0x67
+    // there are 32 ID's polled by smartport master
+    // remaining 3 bits are crc (according to comments in openTx code)
+
