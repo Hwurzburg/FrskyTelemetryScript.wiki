@@ -17,13 +17,29 @@ If more sensors are found, the poll sequence returns almost to a normal search p
 The sensor answers to every pool on its physical ID to announce its presence.
 If no data can be transmitted (no refresh), the sensor answers by an empty packet and a false CRC (type 0x00, ID 0x0000, value 0x00000000, CRC 0xFF).
 
-byte(s)	descrption
-1	type (only 0x10 at now)
-2	sensor logical ID
-4	value
-1	CRC
+|byte(s)|descrption|
+|-------|----------|
+|1|type 0x10,0x30,0x31,0x32|
+|2|sensor logical ID|
+|4|value|
+|1|CRC|
+
+Types (from betaflight for MSP over Frsky)
+* FSSP_DATA_FRAME = 0x10 (Standard Frsky sensor Frame)
+* FSSP_MSPC_FRAME_SMARTPORT = 0x30, // MSP client frame
+* FSSP_MSPC_FRAME_FPORT = 0x31, // MSP client frame
+* FSSP_MSPS_FRAME = 0x32, // MSP server frame (to OpenTX radio 6bytes payload)
 
 **Phisycal Sensor ID List**
+
+Sensor Ids (from betaflight for MSP over Frsky)
+1. FSSP_SENSOR_ID1 = 0x1B,
+1. FSSP_SENSOR_ID2 = 0x0D,
+1. FSSP_SENSOR_ID3 = 0x34,
+1. FSSP_SENSOR_ID4 = 0x67
+// there are 32 ID's polled by smartport master
+// remaining 3 bits are crc (according to comments in openTx code)
+
 
 |ID|description|
 |----|---------------------|
@@ -55,17 +71,4 @@ byte(s)	descrption
 |0x39|// Physical ID 26 - Power Box|
 |0xBA|// Physical ID 27 - Temp|
 |0x1B|// Physical ID 28 - Fuel (ArduPilot/Betaflight)|
-
-    FSSP_DATA_FRAME = 0x10,
-    FSSP_MSPC_FRAME_SMARTPORT = 0x30, // MSP client frame
-    FSSP_MSPC_FRAME_FPORT = 0x31, // MSP client frame
-    FSSP_MSPS_FRAME = 0x32, // MSP server frame
-
-    // ID of sensor. Must be something that is polled by FrSky RX
-    FSSP_SENSOR_ID1 = 0x1B,
-    FSSP_SENSOR_ID2 = 0x0D,
-    FSSP_SENSOR_ID3 = 0x34,
-    FSSP_SENSOR_ID4 = 0x67
-    // there are 32 ID's polled by smartport master
-    // remaining 3 bits are crc (according to comments in openTx code)
 
