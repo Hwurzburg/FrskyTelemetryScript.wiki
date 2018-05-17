@@ -25,10 +25,12 @@ If no data can be transmitted (no refresh), the sensor answers by an empty packe
 |1|CRC|
 
 Types (from betaflight for MSP over Frsky)
-* FSSP_DATA_FRAME = 0x10 (Standard Frsky sensor Frame)
+* FSSP_DATA_FRAME = 0x10 (Standard Frsky sensor Frame, OpenTX passes to LUA sensor_logical_ID:0x5000-0x50FF)
 * FSSP_MSPC_FRAME_SMARTPORT = 0x30, // MSP client frame
 * FSSP_MSPC_FRAME_FPORT = 0x31, // MSP client frame
-* FSSP_MSPS_FRAME = 0x32, // MSP server frame (to OpenTX radio 6bytes payload)
+* FSSP_MSPS_FRAME = 0x32, // MSP server frame (OpenTX passes to LUA sensor_logical_ID:0x0000-0xFFFF)
+
+**For full bandwidth 2 way communication with OpenTX, FC has to use sensor logical ID 0x32 because it's the only ID passed to LUA untouched. LUA can use all sensor IDs because the FC has full control on what to read or discard.**
 
 **Phisycal Sensor ID List**
 
