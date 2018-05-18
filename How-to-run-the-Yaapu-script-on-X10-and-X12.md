@@ -19,7 +19,7 @@ press [PAGE]
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step2.PNG)
 
-browse to script folder
+browse to the YAAPU script folder
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step3.PNG)
 
