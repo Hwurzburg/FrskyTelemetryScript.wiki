@@ -2,7 +2,9 @@ When running the Yaapu script as a widget you need to configure up to 4 full scr
 
 Each page will have the Yaapu Widget configured to show different information.
 
-You configure the widget by changing the page option in the widget settings.
+To toggle between pages short press the [PAGE] button.
+
+The Widget is configured by changing the page option in the "Widget settings".
 
 Widget valid page options are
 1. main screen for single or aggregate view (mandatory)
