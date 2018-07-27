@@ -108,6 +108,8 @@ from the model page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep21.png)
 
+**Turn your radio OFF and ON, the Yaapu widget should start at Power On!**
+
 ### Optional steps
 
 To display the min/max screen repeat the steps from 9 to 20, you have to add an extra Yaapu full screen widget and set the script "page" option to 3 (step 18)
