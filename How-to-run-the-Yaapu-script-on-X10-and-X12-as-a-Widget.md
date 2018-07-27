@@ -163,5 +163,5 @@ Exit from the menu script by long pressing [RTN], then short press [RTN] twice t
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep28.png)
 
-**Note: to reload the changes in the configuration you must change page at least once by short pressing [PAGE]**
+**Note: to apply the changes to the running widget you have change page at least once by short pressing [PAGE], for instance toggle from the main screen to the message history screen**
 
