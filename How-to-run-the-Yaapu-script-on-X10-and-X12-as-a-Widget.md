@@ -1,4 +1,7 @@
-When running the Yaapu script as a widget you need to configure up to 4 full screen telemetry pages, each page will have the Yaapu Widget configured to show different information.
+When running the Yaapu script as a widget you need to configure up to 4 full screen telemetry pages.
+
+Each page will have the Yaapu Widget configured to show different information.
+
 You configure the widget by changing the page option in the widget settings.
 
 Widget valid page options are
@@ -128,10 +131,31 @@ stop discovery and press [RTN] twice to go back to the Yaapu widget
 
 ### How to access script configuration menu while in widget mode
 
-From any of the telemetry pages, (the Yaapu main widget page in this example)
+From any of the telemetry pages, (the Yaapu main widget page in this example) long press [SYS] to enter the Radio Setup
 
-![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep22.png)
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep23.png)
 
-long press [SYS] to enter the Radio Setup
+press [PAGE] to select the "SD CARD" tab
 
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep24.png)
+
+browse to the /SCRIPTS/YAAPU folder
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep25.png)
+
+and run the "menu.lua" or "menu.luac" file by pressing [ENCODER] and selecting the "Execute" option
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep26.png)
+
+this will show the Yaapu script configuration menu
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep27.png)
+
+all changes are saved automatically.
+
+Exit from the menu script by long pressing [RTN], then short press [RTN] twice to return to the main model telemetry page
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep28.png)
+
+**Note: to reload the changes in the configuration you must change page at least once by short pressing [PAGE]**
 
