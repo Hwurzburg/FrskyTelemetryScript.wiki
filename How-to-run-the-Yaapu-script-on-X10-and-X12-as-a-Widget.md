@@ -9,7 +9,7 @@ Widget valid page options are
 
 ### Detailed steps
 
-First select the blue theme by following 
+1. First select the blue theme by following 
 [this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12)
 
 from the model page
@@ -86,9 +86,15 @@ select "Widget settings" to enter the Yaapu widget options menu
 
 press [ENCODER] (1 will start blinking) and change the "page" option to 2
 
-![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep18.png)
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep19.png)
 
-press [RTN]
+press [RTN] to display the mavlink message history screen 
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep20.png)
+
+press [RTN] to return to the main telemetry setup page
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep21.png)
 
 
 
