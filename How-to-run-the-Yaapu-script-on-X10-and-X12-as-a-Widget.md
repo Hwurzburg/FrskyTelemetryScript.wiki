@@ -7,7 +7,7 @@ Widget valid page options are
 1. min/max screen for single or aggregate view (optional)
 1. main screen for dual battery view (optional)
 
-### Steps
+### Detailed steps
 
 First select the blue theme by following 
 [this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12)
@@ -28,7 +28,7 @@ uncheck "Top Bar" and "Sliders+Trims"
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep4.png)
 
-select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empy widget layout
+select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empty widget layout
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep5.png)
 
@@ -36,6 +36,37 @@ short press [ENCODER] to assign a widget to the layout, the first available widg
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep6.png)
 
+scroll the encoder until you see the Yaapu scritp main display
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep7.png)
+
+press [ENCODER] to confirm the widget selection
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep8.png)
+
+press [RTN] to return to the telemetry pages setup
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep9.png)
+
+next add a new telemetry page by pressing [PAGE] to select the plus icon
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep10.png)
+
+press [ENCODER] to create a new page, the Yaapu widget instance of this page will hold the mavlink message history
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep11.png)
+
+uncheck "Top Bar" and "Sliders+Trims"
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep12.png)
+
+select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empty widget layout
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep13.png)
+
+short press [ENCODER] to assign a widget to the layout, the first available widget will be shown, "Gauge" in this example
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep14.png)
 
 
 
