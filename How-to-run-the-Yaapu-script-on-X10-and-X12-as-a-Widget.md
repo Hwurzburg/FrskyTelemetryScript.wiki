@@ -14,12 +14,12 @@ Widget valid page options are
 
 ### Index
 
-* [Mandatory steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#detailed-steps)
-* [Optional steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#optional)
+* [Mandatory steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#mandatory-steps)
+* [Optional steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#optional-steps)
 * [Sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#sensor-discovery)
 * [Configuration menu](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#how-to-access-the-script-configuration-menu-while-in-widget-mode)
 
-### Detailed steps
+### Mandatory steps
 
 First select the blue theme by following 
 [this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12)
@@ -108,7 +108,7 @@ from the model page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep21.png)
 
-### Optional
+### Optional steps
 
 To display the min/max screen repeat the steps from 9 to 20, you have to add an extra Yaapu full screen widget and set the script "page" option to 3 (step 18)
 
