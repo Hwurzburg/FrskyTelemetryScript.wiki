@@ -9,34 +9,34 @@ Widget valid page options are
 
 ### Detailed steps
 
-1. First select the blue theme by following 
+First select the blue theme by following 
 [this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12)
 
 from the model page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep1.png)
 
-long press [TELE] to enter telemetry page setup
+1. long press [TELE] to enter telemetry page setup
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep2.png)
 
-short press [ENCODER] and use the encoder to change the "Layout" to full screen, confirm with [ENCODER] and press [RTN] to exit from the "Layout" setup
+1. short press [ENCODER] and use the encoder to change the "Layout" to full screen, confirm with [ENCODER] and press [RTN] to exit from the "Layout" setup
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep3.png)
 
-uncheck "Top Bar" and "Sliders+Trims"
+1. uncheck "Top Bar" and "Sliders+Trims"
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep4.png)
 
-select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empty widget layout
+1. select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empty widget layout
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep5.png)
 
-short press [ENCODER] to assign a widget to the layout, the first available widget will be shown, "Gauge" in this example
+1. short press [ENCODER] to assign a widget to the layout, the first available widget will be shown, "Gauge" in this example
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep6.png)
 
-scroll the encoder until you see the Yaapu scritp main display
+1. scroll the encoder until you see the Yaapu scritp main display
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep7.png)
 
