@@ -108,9 +108,9 @@ To display dual battery screen repeat the steps from 9 to 20, you have to add an
 
 Now from the model page long press [MDL]
 
-![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step1.PNG)
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep22.PNG)
 
-press [PAGE] to select the telemetry page
+press [PAGE] and select the telemetry page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step1b.PNG)
 
