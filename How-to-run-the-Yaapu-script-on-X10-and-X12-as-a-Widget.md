@@ -12,6 +12,8 @@ Widget valid page options are
 1. min/max screen for single or aggregate view (optional)
 1. main screen for dual battery view (optional)
 
+* [Detailed steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget/detailed-steps)
+
 ### Detailed steps
 
 First select the blue theme by following 
