@@ -106,7 +106,7 @@ To display dual battery screen repeat the steps from 9 to 20, you have to add an
 
 ### Sensor discovery
 
-Now from the model page long press [MDL]
+Now from the Yaapu widget page long press [MDL]
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep22.PNG)
 
@@ -114,4 +114,6 @@ press [PAGE] and select the telemetry page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step1b.PNG)
 
-run sensor discovery to get the GPS sensor, press [RTN] to go back to model page, do not stop sensor discovery
+run "Discover new sensors", press [RTN] twice to go back to the Yaapu widget while discovery is running (do not stop sensor discovery)
+
+As a last step from the Yaapu widget page long press [MDL], use the encoder to select the telemetry page: all sensors should have been discovered, stop discovery and press [RTN] twice to go back to the Yaapu widget
