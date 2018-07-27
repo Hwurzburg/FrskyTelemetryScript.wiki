@@ -138,6 +138,8 @@ all sensors should have been discovered
 
 stop discovery and press [RTN] twice to go back to the Yaapu widget
 
+**Note: in order for discovery to work the telemetry link has to be active!**
+
 ### How to access the script configuration MENU while in Widget mode
 
 From any of the telemetry pages, (the Yaapu main widget page in this example)
