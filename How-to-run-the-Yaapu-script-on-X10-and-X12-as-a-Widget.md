@@ -125,3 +125,13 @@ use the encoder to select the telemetry page:
 all sensors should have been discovered
 
 stop discovery and press [RTN] twice to go back to the Yaapu widget
+
+### How to access script configuration menu while in widget mode
+
+From any of the telemetry pages, (the Yaapu main widget page in this example)
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep22.png)
+
+long press [SYS] to enter the Radio Setup
+
+
