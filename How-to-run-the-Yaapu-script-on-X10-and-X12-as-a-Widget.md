@@ -108,7 +108,7 @@ To display dual battery screen repeat the steps from 9 to 20, you have to add an
 
 Now from the Yaapu widget page long press [MDL]
 
-![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep22.PNG)
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep22.png)
 
 press [PAGE] and select the telemetry page
 
@@ -116,4 +116,12 @@ press [PAGE] and select the telemetry page
 
 run "Discover new sensors", press [RTN] twice to go back to the Yaapu widget while discovery is running (do not stop sensor discovery)
 
-As a last step from the Yaapu widget page long press [MDL], use the encoder to select the telemetry page: all sensors should have been discovered, stop discovery and press [RTN] twice to go back to the Yaapu widget
+As a last step from the Yaapu widget page long press [MDL]
+
+![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep22.png)
+
+use the encoder to select the telemetry page: 
+
+all sensors should have been discovered
+
+stop discovery and press [RTN] twice to go back to the Yaapu widget
