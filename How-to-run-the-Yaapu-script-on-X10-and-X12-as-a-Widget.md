@@ -16,83 +16,83 @@ from the model page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep1.png)
 
-1. long press [TELE] to enter telemetry page setup
+1.long press [TELE] to enter telemetry page setup
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep2.png)
 
-1. short press [ENCODER] and use the encoder to change the "Layout" to full screen, confirm with [ENCODER] and press [RTN] to exit from the "Layout" setup
+2.short press [ENCODER] and use the encoder to change the "Layout" to full screen, confirm with [ENCODER] and press [RTN] to exit from the "Layout" setup
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep3.png)
 
-1. uncheck "Top Bar" and "Sliders+Trims"
+3.uncheck "Top Bar" and "Sliders+Trims"
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep4.png)
 
-1. select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empty widget layout
+4.select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empty widget layout
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep5.png)
 
-1. short press [ENCODER] to assign a widget to the layout, the first available widget will be shown, "Gauge" in this example
+5.short press [ENCODER] to assign a widget to the layout, the first available widget will be shown, "Gauge" in this example
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep6.png)
 
-1. scroll the encoder until you see the Yaapu scritp main display
+6.scroll the encoder until you see the Yaapu scritp main display
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep7.png)
 
-press [ENCODER] to confirm the widget selection
+7.press [ENCODER] to confirm the widget selection
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep8.png)
 
-press [RTN] to return to the telemetry pages setup
+8.press [RTN] to return to the telemetry pages setup
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep9.png)
 
-next add a new telemetry page by pressing [PAGE] to select the plus icon
+9.next add a new telemetry page by pressing [PAGE] to select the plus icon
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep10.png)
 
-press [ENCODER] to create a new page, the Yaapu widget instance of this page will hold the mavlink message history
+10.press [ENCODER] to create a new page, the Yaapu widget instance of this page will hold the mavlink message history
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep11.png)
 
-uncheck "Top Bar" and "Sliders+Trims"
+11.uncheck "Top Bar" and "Sliders+Trims"
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep12.png)
 
-select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empty widget layout
+12.select "Setup widgets" and press [ENCODER], you'll be presented with a full screen empty widget layout
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep13.png)
 
-short press [ENCODER] to assign a widget to the layout, the first available widget will be shown, "Gauge" in this example
+13.short press [ENCODER] to assign a widget to the layout, the first available widget will be shown, "Gauge" in this example
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep14.png)
 
-scroll the encoder until you see the Yaapu scritp main display
+14.scroll the encoder until you see the Yaapu scritp main display
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep15.png)
 
-confirm the selection with [ENCODER]
+15.confirm the selection with [ENCODER]
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep16.png)
 
-long press [ENCODER] to enter the widget menu
+16.long press [ENCODER] to enter the widget menu
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep17.png)
 
-select "Widget settings" to enter the Yaapu widget options menu
+17.select "Widget settings" to enter the Yaapu widget options menu
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep18.png)
 
-press [ENCODER] (1 will start blinking) and change the "page" option to 2
+18.press [ENCODER] (1 will start blinking) and change the "page" option to 2
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep19.png)
 
-press [RTN] to display the mavlink message history screen 
+19.press [RTN] to display the mavlink message history screen 
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep20.png)
 
-press [RTN] to return to the main telemetry setup page
+20.press [RTN] to return to the main telemetry setup page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep21.png)
 
