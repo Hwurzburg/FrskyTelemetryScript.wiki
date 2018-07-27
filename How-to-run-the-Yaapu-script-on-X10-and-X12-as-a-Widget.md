@@ -18,6 +18,7 @@ Widget valid page options are
 * [Optional steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#optional-steps)
 * [Sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#sensor-discovery)
 * [Configuration menu](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#how-to-access-the-script-configuration-menu-while-in-widget-mode)
+* [Notes](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#notes)
 
 ### Mandatory steps
 
@@ -176,3 +177,9 @@ Exit from the menu script by long pressing [RTN], then short press [RTN] twice t
 
 **Note: to apply the changes to the running widget you have to change the widget active page at least once by short pressing [PAGE], for instance toggle from the main screen to the message history screen**
 
+### Notes
+
+Extra telemetry pages can be added to show whatever widget the user wants to, the Yaapu widget will be running in the background and all telemetry related events will be vocally reported.
+This allows to leverage the full OpenTX flexibility while the Yaapu script is running.
+
+While the "menu.lua" configuration menu is running all the widgets are stopped (execution is frozen) and all telemetry info received while in the configuration menu is lost, this is an OpenTX limit, i.e. while a one time script is running all other LUA script are stopped, the user has to keep this in mind when launching the configuration menu while flying!. While in the menu the flight timer is not stopped or reset and once back to the telemetry page it will report the correct flight time.
