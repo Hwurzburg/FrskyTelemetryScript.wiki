@@ -12,6 +12,8 @@ Widget valid page options are
 1. min/max screen for single or aggregate view (optional)
 1. main screen for dual battery view (optional)
 
+## Index
+
 * [Mandatory steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#detailed-steps)
 * [Optional steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#optional)
 * [Sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#sensor-discovery)
