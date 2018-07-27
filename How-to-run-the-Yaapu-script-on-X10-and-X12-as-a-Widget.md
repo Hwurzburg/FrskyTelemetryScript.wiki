@@ -96,9 +96,17 @@ from the model page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep21.png)
 
+### Optional
 
+To display the min/max screen repeat the steps from 9 to 20, you have to add an extra Yaapu full screen widget and set the script "page" option to 3 (step 18)
 
-then from the model page long press [MDL]
+To display dual battery screen repeat the steps from 9 to 20, you have to add an extra Yaapu full screen widget and set the script "page" option to 4 (step 18)
+
+**Turn your radio OFF and ON, the Yaapu widget should start at Power On!**
+
+### Sensor discovery
+
+Now from the model page long press [MDL]
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step1.PNG)
 
@@ -106,4 +114,4 @@ press [PAGE] to select the telemetry page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_step1b.PNG)
 
-run sensor discovery to get the GPS sensor, press [RTN] to go back to model page
+run sensor discovery to get the GPS sensor, press [RTN] to go back to model page, do not stop sensor discovery
