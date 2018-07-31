@@ -1,5 +1,3 @@
-# Yaapu Frsky Telemetry Script
-
 This is the home of the Yaapu Telemetry Script project, a [LUA](https://www.lua.org/about.html) telemetry script for the Frsky Horus and Taranis radios using the ArduPilot frsky passthru telemetry protocol.
 
 The supported radios are:
