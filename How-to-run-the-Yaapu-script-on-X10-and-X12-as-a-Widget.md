@@ -12,6 +12,8 @@ Widget valid page options are
 1. min/max screen for single or aggregate view (optional)
 1. main screen for dual battery view (optional)
 
+**Note: after the files has been copied to the SD card the radio needs to be rebooted to clear all widget caches**
+
 ### Index
 
 * [Mandatory steps](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#mandatory-steps)
