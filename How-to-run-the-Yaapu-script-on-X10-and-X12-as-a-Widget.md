@@ -12,7 +12,7 @@ Widget valid page options are
 1. min/max screen for single or aggregate view (optional)
 1. main screen for dual battery view (optional)
 
-**Note: after the files has been copied to the SD card the radio needs to be rebooted to clear all widget caches**
+**Note: after the files have been copied to the SD card the radio needs to be rebooted to clear all widget caches**
 
 ### Index
 
