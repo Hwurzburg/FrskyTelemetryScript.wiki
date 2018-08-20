@@ -7,7 +7,7 @@ The script exposes to OpenTX the following variables via the [setTelemetryValue(
  |Curr|Current [A]|Custom|020F|0|Current (A)|1|
  |VFAS|Voltage [V]|Custom|021F|0|Voltage (V)|2|
  |GAlt|GPS Altitude [m]|Custom|082F|0|Meters (m)|1|
- |GSpd|Ground Speed [m/s]|Custom|083F|0|Speed (m/s)|1|
+ |GSpd|Ground/Air Speed [m/s]|Custom|083F|0|Speed (m/s)|1|
  |Hdg|Compass heading [deg]|Custom|084F|0|Heading (°)|1|
  |Fuel|Remaining batt %|Custom|060F|0|Raw|0|
  |IMUt|IMU temp °C|Custom|041F|0|Temp (°C)|0|
