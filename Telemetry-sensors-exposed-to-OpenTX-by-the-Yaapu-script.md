@@ -10,7 +10,7 @@ The script exposes to OpenTX the following variables via the [setTelemetryValue(
  |GSpd|Ground Speed [m/s]|Custom|083F|0|Speed (m/s)|1|
  |Hdg|Compass heading [deg]|Custom|084F|0|Heading (°)|1|
  |Fuel|Remaining batt %|Custom|060F|0|Raw|0|
- |IMUt|IMU temp °C|Custom|041F|0|(°C)|0|
+ |IMUt|IMU temp °C|Custom|041F|0|Temp (°C)|0|
  |ARM|Arming status|Custom|060F|1|Raw|0|
 
 These variables need to be discovered by running "discover new sensors" in the model telemetry page.
