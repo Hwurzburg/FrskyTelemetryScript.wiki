@@ -2,7 +2,7 @@ The script exposes to OpenTX the following variables via the [setTelemetryValue(
 
 |Parameter|Description|Type|ID|Instance|Unit of Measure|Precision
  |---|---|---|---|---|---|---|
- |Alt|Altitude [m]|Custom|0100|1|Meters (m)|1|
+ |Alt|Altitude [m]|Custom|010F|0|Meters (m)|1|
  |VSpd|Vertical speed [m/s]|Custom|011F|0|Speed (m/s)|2|
  |Curr|Current [A]|Custom|020F|0|Current (A)|1|
  |VFAS|Voltage [V]|Custom|021F|0|Voltage (V)|2|
