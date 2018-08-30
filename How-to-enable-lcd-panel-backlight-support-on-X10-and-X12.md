@@ -24,6 +24,6 @@ create a new function that will turn the backlight on when the logical switch pr
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_lcd_s3.png)
 
-Note: the function number does not matter as long as you use the switch created in the previous step
+**Note: the function number does not matter as long as you use the switch created in the previous step**
 
 done, this is it!
