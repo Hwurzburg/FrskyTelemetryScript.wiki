@@ -13,7 +13,7 @@ both support all of the telemetry DIY 0x5000 packets sent by ardupilot’s [frsk
 
 The script is also compatible with the excellent [MavlinkToPassthru](https://github.com/zs6buj/MavlinkToPassthru) converter firmware by Eric Stockenstrom
 
-Requires [OpenTX 2.2.x, 2.2.3 is recommended](http://www.open-tx.org/) and a recent release of [ArduPilot](http://ardupilot.org/ardupilot/index.html) with support for frsky passthrough protocol .
+Requires [OpenTX 2.2.x](http://www.open-tx.org/)(2.2.3 recommended) and a recent release of [ArduPilot](http://ardupilot.org/ardupilot/index.html) with support for frsky passthrough protocol .
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/x10.png)
 
