@@ -22,7 +22,6 @@ Requires [OpenTX 2.2.1/2.2.2](http://www.open-tx.org/) and a recent release of [
 ![X7](https://github.com/yaapu/FrskyTelemetryScript/raw/master/TARANIS/IMAGES/x7.png)
 
 ## Index
-
  - [display layout](https://github.com/yaapu/FrskyTelemetryScript#display-layout)
  - [features](https://github.com/yaapu/FrskyTelemetryScript#features)
  - [advanced features](https://github.com/yaapu/FrskyTelemetryScript#advanced-features)
@@ -33,8 +32,10 @@ Requires [OpenTX 2.2.1/2.2.2](http://www.open-tx.org/) and a recent release of [
  - [cell count detection](https://github.com/yaapu/FrskyTelemetryScript#cell-count-detection)
  - [airspeed vs groundspeed](https://github.com/yaapu/FrskyTelemetryScript#airspeed-vs-groundspeed)
  - [alerts](https://github.com/yaapu/FrskyTelemetryScript#alerts)
+ - [telemetry reset](https://github.com/yaapu/FrskyTelemetryScript#telemetry-reset)
  - [script timing and update rates](https://github.com/yaapu/FrskyTelemetryScript#script-timing-and-update-rates)
  - [configuration](https://github.com/yaapu/FrskyTelemetryScript#configuration)
+ - [ardupilot configuration](https://github.com/yaapu/FrskyTelemetryScript#ardupilot-configuration)
  - [installation on Taranis](https://github.com/yaapu/FrskyTelemetryScript#installation-on-taranis)
  - [installation on Horus](https://github.com/yaapu/FrskyTelemetryScript#installation-on-horus)
  - [sound files customization](https://github.com/yaapu/FrskyTelemetryScript#sound-files-customization)
@@ -42,3 +43,4 @@ Requires [OpenTX 2.2.1/2.2.2](http://www.open-tx.org/) and a recent release of [
  - [hardware requirements](https://github.com/yaapu/FrskyTelemetryScript#hardware-requirements)
  - [support and troubleshooting](https://github.com/yaapu/FrskyTelemetryScript#support-and-troubleshooting)
  - [credits](https://github.com/yaapu/FrskyTelemetryScript#credits)
+ 
