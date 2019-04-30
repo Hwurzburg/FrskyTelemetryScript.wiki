@@ -1,5 +1,7 @@
 This is the home of the Yaapu Telemetry Script project, a [LUA](https://www.lua.org/about.html) telemetry script for the Frsky Horus and Taranis radios using the ArduPilot frsky passthru telemetry protocol.
 
+**Note: the latest pre-release versions are downloadable from the [releases](https://github.com/yaapu/FrskyTelemetryScript/releases) section** 
+
 The supported radios are:
 - Taranis X9D(+) and QX7 on OpenTX 2.2.x (2.2.3 recommended)
 - X-Lite on OpenTX 2.2.2/2.2.3 (by using the QX7 version)
