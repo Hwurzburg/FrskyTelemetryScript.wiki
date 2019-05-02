@@ -31,7 +31,7 @@ Requires [OpenTX 2.2.x](http://www.open-tx.org/)(2.2.3 recommended) and a recent
  - [sensor discovery](https://github.com/yaapu/FrskyTelemetryScript#sensor-discovery-optional)
  - [supported flight modes](https://github.com/yaapu/FrskyTelemetryScript#supported-flight-modes)
  - [voltage sources](https://github.com/yaapu/FrskyTelemetryScript#voltage-sources)
- - [supported battery configurations](https://github.com/yaapu/FrskyTelemetryScript#supported-battery-configurations)
+ - [supported battery configurations](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-battery-configurations)
  - [cell count detection](https://github.com/yaapu/FrskyTelemetryScript#cell-count-detection)
  - [airspeed vs groundspeed](https://github.com/yaapu/FrskyTelemetryScript#airspeed-vs-groundspeed)
  - [alerts](https://github.com/yaapu/FrskyTelemetryScript#alerts)
