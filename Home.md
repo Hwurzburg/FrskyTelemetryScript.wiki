@@ -28,7 +28,7 @@ Requires [OpenTX 2.2.x](http://www.open-tx.org/)(2.2.3 recommended) and a recent
  - [display layout](https://github.com/yaapu/FrskyTelemetryScript#display-layout)
  - [features](https://github.com/yaapu/FrskyTelemetryScript#features)
  - [advanced features](https://github.com/yaapu/FrskyTelemetryScript#advanced-features)
- - [sensor discovery](https://github.com/yaapu/FrskyTelemetryScript#sensor-discovery-optional)
+ - [sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/Telemetry-sensors-discovery)
  - [supported flight modes](https://github.com/yaapu/FrskyTelemetryScript#supported-flight-modes)
  - [voltage sources](https://github.com/yaapu/FrskyTelemetryScript#voltage-sources)
  - [supported battery configurations](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-battery-configurations)
