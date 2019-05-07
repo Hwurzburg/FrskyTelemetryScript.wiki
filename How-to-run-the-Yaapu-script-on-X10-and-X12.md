@@ -1,3 +1,4 @@
+**Note: since version 1.8.0 this is no longer supported, please run the script as a [Widget](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget)**
 First select the blue theme by following 
 [this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12)
 
