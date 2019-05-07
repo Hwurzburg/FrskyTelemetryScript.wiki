@@ -6,8 +6,7 @@ On the Horus the procedure is different: you start sensor discovery in the model
 If this does not work sensors can still be created manually in the model telemetry page.
 
 Note: The A2 sensor (analog input port) will only be discovered on X4R and X6R receivers.
- 
-Sensor values are passed to OpenTX only when the script receives valid telemetry from the rx!
+Note: Sensor values are passed to OpenTX only when the script receives valid telemetry from the rx!
 
 The script exposes to OpenTX the following variables via the [setTelemetryValue()](https://opentx.gitbooks.io/opentx-2-2-lua-reference-guide/general/setTelemetryValue.html) function
 
