@@ -25,7 +25,7 @@ Widget valid page options are
 ### Mandatory steps
 
 First select the blue theme by following 
-[this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12)
+[this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12) (since **version 1.8.0 this is not required anymore**)
 
 from the model page
 
