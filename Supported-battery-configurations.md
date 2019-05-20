@@ -15,6 +15,7 @@ If autodetection fails it's possible to individually override cell count in the 
 ## Support for pack voltage above 51V (version 1.8.0 and above)
 
 To support a battery with a voltage higher than 51V it is necessary to override cell count to 12s for that battery.
+
 Note: this is supported only for single, dual independent or dual parallel batteries configurations.
 
 
@@ -32,8 +33,11 @@ Battery stats can be displayed in aggregate view or separate battery view (batte
 In aggregate battery view Cell voltage is the minimun cell voltage between battery 1 and 2, current is the sum of current 1 and current 2, consumed mAh is the sum of mAh 1 and mAh 2 and battery percentage is the weighted average of percentage 1 and percentage 2.
 - Dual FLVSS + single power module: In this configuration 2 batteries will be detected, vs will be displayed next to the cell voltage, Cell voltage is the minimum cell voltage of the pack. The script assumes that the power module is monitoring the aggregate current from both batteries (in parallel), i.e. load is equally shared between the two batteries and the displayed current in dual battery view will be half on battery 1 and half on battery 2.
 
+To enable this configuration select "par" as battery wiring, this is the default configuration.
+
 ## Dual battery configuration: serial wiring (version 1.8.0 and above)
 - Dual chained FLVSS + single power module: In this configuration 1 battery will be detected, vs will be displayed next to the cell voltage, Cell voltage is the minimum cell voltage of both packs. Current and consumed mAh will be reported. Battery percentage depends on battery capacity either received from ArduPilot or overriden from the menu.
+
 To enable this configuration select "ser" as battery wiring and configure pack capacity for battery 1 only (battery 2 capacity is ignored). Cell count can be individually overriden for each battery.
 
 ## Dual battery configuration: independent wiring (version 1.8.0 and above)
