@@ -1,9 +1,9 @@
+Version 1.8.0 and above adds support for up to 6 user selected frsky sensors to be displayed on screen.
+Sensor values are displayed on an extra screen reachable by pressing [ENTER] from the status message history.
+
 ![X9Dsensors_display](https://github.com/yaapu/FrskyTelemetryScript/blob/master/TARANIS/IMAGES/x9_alt_displayinfo.png)
 
 ![X7sensors_display](https://github.com/yaapu/FrskyTelemetryScript/blob/master/TARANIS/IMAGES/x7_alt_displayinfo.PNG)
-
-Version 1.8.0 and above introduce an extra screen reachable by pressing [ENTER] from the status message history.
-This screen adds support for up to 6 user selected frsky sensors to be displayed on screen.
 
 Sensors are defined in a lua file in the \MODELS\yaapu\ folder.
 
