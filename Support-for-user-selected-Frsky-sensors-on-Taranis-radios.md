@@ -1,5 +1,8 @@
-Version 1.8.0 and above adds support for up to 6 user selected frsky sensors to be displayed on screen.
+Version 1.8.0 and above adds support for up to 6 user selected frsky sensors to be displayed on screen. These sensors must first be discovered in the OpenTX telemetry page.
+
 Sensor values are displayed on an extra screen reachable by pressing [ENTER] from the status message history.
+
+In the following screenshot I'm showing FLVSS cells data.
 
 ![X9Dsensors_display](https://github.com/yaapu/FrskyTelemetryScript/blob/master/TARANIS/IMAGES/x9_alt_displayinfo.png)
 
