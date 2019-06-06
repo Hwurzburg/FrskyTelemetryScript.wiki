@@ -1,4 +1,4 @@
-All sound files are inside the SOUNDS/yaapu0/"language" folder, where language is a 2 chars language code.
+All sound files are inside the SOUNDS/yaapu0/**language** folder, where language is a 2 chars language code.
 
 Sound files can be customized but must be compatible with [OpenTX](https://opentx.gitbooks.io/manual-for-opentx-2-2/content/advanced/audio.html)
 
