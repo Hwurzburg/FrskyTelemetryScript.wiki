@@ -1,13 +1,13 @@
 ### Steps for a proper installation
 * flash your radio to the latest OpenTX release, (2.2.3 at the time of this writing)
-* make sure to enable both lua and luac support by checking the relevant options prior to flashing your radio with Companion
+* enable both lua and luac support by checking the relevant options prior to flashing your radio with Companion
 
 ![luac_option](https://user-images.githubusercontent.com/30294218/59287407-e30d3f00-8c71-11e9-8e4a-f47b5cbc3ac7.png)
 
 * copy the contents of the [SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/master/TARANIS/SD) to your radio SD card
-* go to the telemetry page on your radio and assign yaapu9 or yaapu7 to a telemetry screen of type "script".
-Refer to the ardupilot [wiki](http://ardupilot.org/copter/docs/common-frsky-telemetry.html#assigning-a-display-script-to-a-screen) for instructions on how to assign the Yaapu script to a telemetry screen on your Taranis.
-* make sure to have the /SOUNDS/yaapu0, MODELS/yaapu and /SCRIPTS/TELEMETRY/yaapu folders.
+* go to the telemetry page on your radio and assign yaapu9 or yaapu7 to a telemetry screen of type "script", more info [here](http://ardupilot.org/copter/docs/common-frsky-telemetry.html#assigning-a-display-script-to-a-screen)
+
+![image](https://user-images.githubusercontent.com/30294218/59289326-1225af80-8c76-11e9-9c39-cbb99ebec9c3.png)
 
 ### Which files to use
 * For X9D/X9D+ and X9E radios use the yaapu9 script
