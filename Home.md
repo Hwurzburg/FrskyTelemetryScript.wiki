@@ -39,7 +39,7 @@ Requires [OpenTX 2.2.x](http://www.open-tx.org/)(2.2.3 recommended) and a recent
  - [script timing and update rates](https://github.com/yaapu/FrskyTelemetryScript#script-timing-and-update-rates)
  - [configuration](https://github.com/yaapu/FrskyTelemetryScript#configuration)
  - [ardupilot configuration](https://github.com/yaapu/FrskyTelemetryScript#ardupilot-configuration)
- - [installation on Taranis](https://github.com/yaapu/FrskyTelemetryScript#installation-on-taranis)
+ - [installation on Taranis](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Taranis-radios)
  - [installation on Horus](https://github.com/yaapu/FrskyTelemetryScript#installation-on-horus)
  - [sound files customization](https://github.com/yaapu/FrskyTelemetryScript#sound-files-customization)
  - [compilation](https://github.com/yaapu/FrskyTelemetryScript#compilation)
