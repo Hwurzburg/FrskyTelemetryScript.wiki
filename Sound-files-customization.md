@@ -1,5 +1,11 @@
 All sound files are inside the SOUNDS/yaapu0/**language** folder, where language is a 2 chars language code.
 
+Supported languages are
+* english (en)
+* italian (it)
+* german (de)
+* french (fr)
+
 Sound files can be customized but must be compatible with [OpenTX](https://opentx.gitbooks.io/manual-for-opentx-2-2/content/advanced/audio.html)
 
 An easy way to automate creation of sound files is by using the [TTSAutomate](https://github.com/CaffeineAU/TTSAutomate) tool with a phrase file.
