@@ -1,3 +1,5 @@
+**Note: versions 1.8.0 and later do not require the blue theme anymore**
+
 From the model page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/x10theme1.png)
