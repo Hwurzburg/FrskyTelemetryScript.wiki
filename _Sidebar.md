@@ -1,4 +1,4 @@
- - [display layout](https://github.com/yaapu/FrskyTelemetryScript#display-layout)
+ - ### [display layout](https://github.com/yaapu/FrskyTelemetryScript#display-layout)
  - [features](https://github.com/yaapu/FrskyTelemetryScript#features)
  - [advanced features](https://github.com/yaapu/FrskyTelemetryScript#advanced-features)
  - [sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/Telemetry-sensors-discovery)
