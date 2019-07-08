@@ -1,6 +1,6 @@
 ### Features
  - [Screen Layout](https://github.com/yaapu/FrskyTelemetryScript#display-layout)
- - [Features](https://github.com/yaapu/FrskyTelemetryScript#features)
+ - [Feature list](https://github.com/yaapu/FrskyTelemetryScript#features)
  - [Sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/Telemetry-sensors-discovery)
  - [Flight modes](https://github.com/yaapu/FrskyTelemetryScript#supported-flight-modes)
  - [Voltage sources](https://github.com/yaapu/FrskyTelemetryScript#voltage-sources)
