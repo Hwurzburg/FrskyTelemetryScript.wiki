@@ -22,3 +22,5 @@
 ### Support and credits
  - [support and troubleshooting](https://github.com/yaapu/FrskyTelemetryScript#support-and-troubleshooting)
  - [credits](https://github.com/yaapu/FrskyTelemetryScript#credits)
+
+[![donate](https://user-images.githubusercontent.com/30294218/61724877-16fa7a80-ad6f-11e9-80de-9771e0b820ae.png)](https://paypal.me/yaapu)
