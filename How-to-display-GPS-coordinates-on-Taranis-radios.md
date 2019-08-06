@@ -4,7 +4,7 @@ GPS coordinates are managed by OpenTX as a sensor discovered in the telemetry pa
 
 **Note**
 
-_The GPS sensor is sent by ardupilot and is not [created](https://github.com/yaapu/FrskyTelemetryScript/wiki/Telemetry-sensors-discovery) by the yaapu script, this implies that GPS coordinates are available event when the yaapu scripts are not running_ 
+_The GPS sensor is sent by ardupilot and is not [created](https://github.com/yaapu/FrskyTelemetryScript/wiki/Telemetry-sensors-discovery) by the yaapu script, this implies that GPS coordinates are available even when the yaapu scripts are not running_ 
 
 They can be shown in a dedicated telemetry screen while the yaapu script is running in another one.
 
