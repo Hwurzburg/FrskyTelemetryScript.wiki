@@ -1,0 +1,1 @@
+By using the yaapu telemetry script or widget a number of openTX sensors can be discovered
