@@ -1,5 +1,6 @@
 ### Features
  - [Screen Layout](https://github.com/yaapu/FrskyTelemetryScript#display-layout)
+ - [Display GPS coordinates on Taranis radios](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-display-GPS-coordinates-on-Taranis-radios)
  - [Feature list](https://github.com/yaapu/FrskyTelemetryScript#features)
  - [Sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/Telemetry-sensors-discovery)
  - [Flight modes](https://github.com/yaapu/FrskyTelemetryScript#supported-flight-modes)
@@ -9,6 +10,8 @@
  - [Airspeed vs Groundspeed](https://github.com/yaapu/FrskyTelemetryScript#airspeed-vs-groundspeed)
  - [Alerts](https://github.com/yaapu/FrskyTelemetryScript#alerts)
  - [Telemetry reset](https://github.com/yaapu/FrskyTelemetryScript#telemetry-reset)
+ - [Telemetry logging to SD](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors)
+
 
 ### Installation and configuration
  - [Ardupilot Configuration](https://github.com/yaapu/FrskyTelemetryScript#ardupilot-configuration)
