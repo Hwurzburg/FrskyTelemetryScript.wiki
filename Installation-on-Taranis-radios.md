@@ -65,4 +65,5 @@ For QX7 and X-Lite radios the correct folder structure is
 ### Add GPS coordinates to a dedicated telemetry screen
 
 As a last step you might want to add GPS coordinates to a dedicated telemetry screen, follow this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors) to set it up.
+
 Logging of GPS to your SD card is possible by using the built in OpenTX logging facilitiy, check this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors) to setup your system. 
