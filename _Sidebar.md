@@ -6,7 +6,6 @@
  - [Flight modes](https://github.com/yaapu/FrskyTelemetryScript#supported-flight-modes)
  - [Voltage sources](https://github.com/yaapu/FrskyTelemetryScript#voltage-sources)
  - [Battery configurations](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-battery-configurations)
- - [Cell Count Detection](https://github.com/yaapu/FrskyTelemetryScript#cell-count-detection)
  - [Airspeed vs Groundspeed](https://github.com/yaapu/FrskyTelemetryScript#airspeed-vs-groundspeed)
  - [Alerts](https://github.com/yaapu/FrskyTelemetryScript#alerts)
  - [Telemetry reset](https://github.com/yaapu/FrskyTelemetryScript#telemetry-reset)
