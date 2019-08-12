@@ -2,10 +2,6 @@
 
 The script exposes to OpenTX the following variables via the [setTelemetryValue()](https://opentx.gitbooks.io/opentx-2-2-lua-reference-guide/general/setTelemetryValue.html) function, this lets end users use them as regular sensors in OpenTX scripts and functions.
 
-**Note**
-
-These sensors con be logged to the SD card, please check the relevant [section](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors) of the wiki
-
 |Parameter|Description|Type|ID|Instance|Unit of Measure|Precision
  |---|---|---|---|---|---|---|
  |Alt|Altitude [m]|Custom|010F|0|Meters (m)|1|
@@ -27,4 +23,5 @@ If this does not work sensors can still be created manually in the model telemet
 Notes
 - the A2 sensor (analog input port) will only be discovered on X4R and X6R receivers.
 - sensor values are passed to OpenTX only when the script receives valid telemetry from the rx!
+- sensors con be logged to the SD card, please check the relevant [section](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors) of the wiki
 
