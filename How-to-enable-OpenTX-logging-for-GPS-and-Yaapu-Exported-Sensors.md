@@ -19,7 +19,7 @@ or in companion
 
 ![image](https://user-images.githubusercontent.com/30294218/62578953-befd6100-b8a2-11e9-871d-0b89dce42095.png)
 
-The log file will be created in the LOGS folder with a name like <model>-<date>.csv
+The log file will be created in the LOGS folder with a name like 'model'-'date'.csv
 
 Log files can be "replayed" in companion by using the log viewer
 
