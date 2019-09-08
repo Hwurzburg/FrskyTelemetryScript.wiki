@@ -24,10 +24,9 @@ Widget valid page options are
 
 ### Mandatory steps
 
-First select the blue theme by following 
-[this guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-setup-the-blue-theme-on-the-X10-and-X12) ( **this is not required with versions 1.8.x and above**)
+**Note: starting with version 1.8.0 the blue theme is not necessary anymore**
 
-from the model page
+From the model page
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep1.png)
 
@@ -177,11 +176,11 @@ Exit from the menu script by long pressing [RTN], then short press [RTN] twice t
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep28.png)
 
-**Note: to apply the changes to the running widget you have to change the widget active page at least once by short pressing [PAGE], for instance toggle from the main screen to the message history screen**
-
 ### Notes
 
 Extra telemetry pages can be added to show whatever widget the user wants to, the Yaapu widget will be running in the background and all telemetry related events will be vocally reported.
 This allows to leverage the full OpenTX flexibility while the Yaapu script is running.
 
-While the "menu.lua" [configuration menu](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#how-to-access-the-script-configuration-menu-while-in-widget-mode) is running all the widgets are stopped (execution is frozen) and all telemetry info received while in the configuration menu is lost, this is an OpenTX limit, i.e. while a one time script is running all other LUA script are stopped, the user has to keep this in mind when launching the configuration menu while flying!. While in the menu the flight timer is not stopped or reset and once back to the telemetry page it will report the correct flight time.
+While the "menu.lua" [configuration menu](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#how-to-access-the-script-configuration-menu-while-in-widget-mode) is running all the widgets are stopped (execution is frozen) and all telemetry info received while in the configuration menu is lost, this is an OpenTX limit, i.e. while a one time script is running all other LUA script are stopped, the user has to keep this in mind when launching the configuration menu while flying!.
+
+While in the menu the flight timer is not stopped or reset and once back to the telemetry page it will report the correct flight time.
