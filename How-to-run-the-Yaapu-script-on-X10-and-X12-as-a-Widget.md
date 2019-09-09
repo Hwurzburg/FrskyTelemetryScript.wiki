@@ -1,6 +1,6 @@
-When running the Yaapu script as a widget you need to configure up to 4 full screen telemetry pages.
+To setup the Yaapu Widget you need to configure up to 4 full screen telemetry pages.
 
-Each page will have the Yaapu Widget configured to show different information.
+Each page will have the Widget configured to show different information.
 
 To toggle between pages short press the [PAGE] button.
 
