@@ -4,13 +4,13 @@
 
 ![luac_option](https://user-images.githubusercontent.com/30294218/59287407-e30d3f00-8c71-11e9-8e4a-f47b5cbc3ac7.png)
 
-Copy the contents of the [SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/master/HORUS/SD) to your radio SD Card.
+* Copy the contents of the [SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/master/HORUS/SD) to your radio SD Card.
 
-Make sure you have the /SOUNDS/yaapu0, SCRIPTS/YAAPU/CFG, SCRIPTS/YAAPU/LIB, SCRIPTS/YAAPU/IMAGES and WIDGETS/Yaapu folders.
+* Make sure you have the /SOUNDS/yaapu0, SCRIPTS/YAAPU/CFG, SCRIPTS/YAAPU/LIB, SCRIPTS/YAAPU/IMAGES and WIDGETS/Yaapu folders.
 
-**Power cycle the radio to clear widget caches!**
+**Note: Power cycle the radio to clear widget caches!**
 
-Follow this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) to setup the script as an OpenTX full screen widget.
+* Follow this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) to setup the script as an OpenTX full screen widget.
 
 **Note:** For the script to control the lcd panel backlight a few extra steps are required, please follow this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-lcd-panel-backlight-support-on-X10-and-X12)
 
@@ -49,4 +49,7 @@ The correct folder structure is
 - /WIDGETS/Yaapu/main.lua
 - /WIDGETS/Yaapu/main.luac 
 
-Logging of GPS to your SD card is possible by using the built in OpenTX logging facilitiy, check this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors) to setup your system. 
+
+#### Enable OpenTX sensor logging to SD card (optional)
+
+Logging of sensor data (GPS for instance) to your SD card is possible by using the built in OpenTX logging facilitiy, check this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors) to setup your system. 
