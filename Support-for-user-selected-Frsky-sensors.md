@@ -1,14 +1,30 @@
-Version 1.8.0 and above adds support for up to 6 user selected frsky sensors to be displayed on screen. These sensors must first be discovered in the OpenTX telemetry page.
+Version 1.8.0 and above adds support for up to 6 user selected frsky sensors to be displayed on screen. 
 
-Sensor values are displayed on an extra screen reachable by pressing [ENTER] from the status message history.
+**Note: These sensors must first be discovered in the OpenTX telemetry page.**
 
-In the following screenshot I'm showing FLVSS cells data.
+### Horus radios
+
+User selected sensor values are displayed on an horizontal row, sensors are numbered from left to right 1 to 6
+
+In the following screenshot the Widget is showing [kerojet engine sensors](https://github.com/yaapu/FrskyTelemetryScript/blob/master/HORUS/SD/SCRIPTS/YAAPU/CFG/examples/kerojet_sensors.lua).
+
+![X10sensors_display](https://github.com/yaapu/FrskyTelemetryScript/blob/master/HORUS/IMAGES/x10sensors.png)
+
+Sensors are defined in a lua file in the \SCRIPTS\YAAPU\CFG folder.
+
+### Taranis Radios
+
+User selected sensor values are displayed on an extra screen reachable by pressing [ENTER] from the status message history.
+
+In the following screenshot the widget is showing [FLVSS cells](https://github.com/yaapu/FrskyTelemetryScript/blob/master/HORUS/SD/SCRIPTS/YAAPU/CFG/examples/flvss_sensors.lua) data.
 
 ![X9Dsensors_display](https://github.com/yaapu/FrskyTelemetryScript/blob/master/TARANIS/IMAGES/x9_alt_displayinfo.png)
 
 ![X7sensors_display](https://github.com/yaapu/FrskyTelemetryScript/blob/master/TARANIS/IMAGES/x7_alt_displayinfo.PNG)
 
 Sensors are defined in a lua file in the \MODELS\yaapu\ folder.
+
+### Sensors file name and syntax
 
 The script looks for a file with the same name of the configuration file but ending in _sensors.lua.
 If the config file is modelname.cfg the lua file has to named modelname_sensors.lua.
