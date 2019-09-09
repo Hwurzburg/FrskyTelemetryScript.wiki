@@ -1,5 +1,5 @@
 ### Steps for a proper installation
-* flash your radio to the latest OpenTX release, (2.2.3 at the time of this writing)
+* flash your radio to the latest OpenTX release, (2.2.4 at the time of this writing)
 * enable both lua and luac support by checking the relevant options prior to flashing your radio with Companion
 
 ![luac_option](https://user-images.githubusercontent.com/30294218/59287407-e30d3f00-8c71-11e9-8e4a-f47b5cbc3ac7.png)
