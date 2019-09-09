@@ -8,7 +8,7 @@ The Widget is configured by changing the page option in the "Widget settings".
 
 Widget valid page options are
 1. main screen for single or aggregate view (mandatory)
-1. mavlink message history screen  (mandatory)
+1. mavlink message history screen  (optional)
 1. min/max screen for single or aggregate view (optional)
 1. main screen for dual battery view (optional)
 
@@ -61,6 +61,12 @@ From the model page
 8. press [RTN] to return to the telemetry pages setup
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep9.png)
+
+**Note:**
+
+_Widget version 1.8.0 and above do not require to dedicate a telemetry page to message history._
+_To access messages it is now possible to define a "page toggle channel" from the config menu assigned to to a switch or slider. By using a 3 pos switch, a "low" value displays the main screen whereas mid and high displays the message screen._
+
 
 9. next add a new telemetry page by pressing [PAGE] to select the plus icon
 
