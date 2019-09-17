@@ -128,6 +128,8 @@ To display dual battery screen repeat the steps from 9 to 20, you have to add an
 
 ### Sensor discovery
 
+**Note: with passthrough telemetry (protocol 10) sensor discovery is optional, the widget works just fine without it!**
+
 Now from the Yaapu widget page long press [MDL]
 
 ![X10](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/horus_wstep22.png)
