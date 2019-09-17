@@ -20,7 +20,7 @@
  - [Configuration menu](https://github.com/yaapu/FrskyTelemetryScript#configuration)
  - [Compilation](https://github.com/yaapu/FrskyTelemetryScript#compilation)
  - [Hardware requirements](https://github.com/yaapu/FrskyTelemetryScript#hardware-requirements)
- - [Sound files customization](https://github.com/yaapu/FrskyTelemetryScript#sound-files-customization)
+ - [Sound files customization](https://github.com/yaapu/FrskyTelemetryScript/wiki/Sound-files-customization)
 
 ### Support and credits
  - [support and troubleshooting](https://github.com/yaapu/FrskyTelemetryScript#support-and-troubleshooting)
