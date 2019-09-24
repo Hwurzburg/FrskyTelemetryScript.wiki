@@ -17,11 +17,10 @@ The script exposes to OpenTX the following variables via the [setTelemetryValue(
 
 On the Taranis you need to run "discover new sensors" in your model telemetry page to use the sensors in OpenTX, the script has to be running for this to work.
  
-On the Horus the procedure is different: you start sensor discovery in the model telemetry page, leave it running and run the Yaapu Script as one time script or as a Widget. Go back to the telemetry page where discovery should still be running and all sensors should have been discovered.
+On the Horus the procedure is different: start sensor discovery in the model telemetry page, leave it running and go back to the widget page pressing [RTN] without stopping the discovery process. Discovery should be running in the background. Now go back to the sensor discovery page by long pressing [MDL] and all sensors should have been discovered.
 If this does not work sensors can still be created manually in the model telemetry page.
 
 Notes
-- the A2 sensor (analog input port) will only be discovered on X4R and X6R receivers.
 - sensor values are passed to OpenTX only when the script receives valid telemetry from the rx!
 - sensors con be logged to the SD card, please check the relevant [section](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors) of the wiki
 
