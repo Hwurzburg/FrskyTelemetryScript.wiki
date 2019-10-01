@@ -64,6 +64,9 @@ change it to the path where imagemagick executable is installed
 - copy the resized tiles from  %UserProfile%/temp to your sd card /SCRIPTS/YAAPU/MAPS/sat_tiles, (refer to the zip file for an example of how the folder structure should be)
 - power cycle the radio
 
-Configure the widget to show the map view
-- assign page 5 to a widget screen the same way as 2 is used for message history
-- and/or define a screen toggle channel in the widget config menu, low is message history, mid is main screen, high is map view. 
+### Configuration
+
+**Note:** The widget requires a valid OpenTX GPS sensor!
+
+The final steps are:
+- define a screen toggle channel in the widget config menu, low is message history, mid is main screen, high is map view. - or assign page 5 to a widget screen the same way as 2 is used for message history, see [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) for more info.
