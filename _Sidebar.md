@@ -17,6 +17,7 @@
  - [Ardupilot Configuration](https://github.com/yaapu/FrskyTelemetryScript#ardupilot-configuration)
  - [Installation on Taranis](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Taranis-radios)
  - [Installation on Horus](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Horus-radios)
+ - [GPS Mapping configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget)
  - [Configuration menu](https://github.com/yaapu/FrskyTelemetryScript#configuration)
  - [Compilation](https://github.com/yaapu/FrskyTelemetryScript#compilation)
  - [Hardware requirements](https://github.com/yaapu/FrskyTelemetryScript#hardware-requirements)
