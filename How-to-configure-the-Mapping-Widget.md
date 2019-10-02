@@ -32,7 +32,7 @@ Waht you'll need:
 
 ### Detailed configuration steps
 
-- run gmapcacther
+- run gmapcacther (More information in the GMapCatcher [User Wiki](https://code.google.com/archive/p/gmapcatcher/wikis/User_Guide.wiki#Download_configuration))
 
 - search your flying site location. 
 
