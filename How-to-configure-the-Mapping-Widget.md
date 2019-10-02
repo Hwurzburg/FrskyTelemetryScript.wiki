@@ -49,7 +49,7 @@ If you'd like to use lower zoom levels simply do the searching at 1 level lower 
 - define min zoom -2 and max zoom 0 and start downloading
 
 **Note** 
-The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md) shows how to set a path and then download the area that would be included in a visual path. Shown below is a 100km path from Greg's flying field to Niagara Falls. Buffalo, NY is just below and Toronto, Canada is on the upper left. (thanks to Greg Covery for the example)
+The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md) shows how to set a path and then download the area that would be included in a visual path. Shown below is an example 100km path. (thanks to Greg Covey for the example)
 > When you Shift+drag the map, then the area included in the visual download zone is queued for download, from the zoom level below the current view zoom level, to the visual download’s minimum zoom level as set
 >
 > One main function of the tool is to allow you to download close-up maps along a path; it gives feedback of the number of tiles downloaded/requested while downloading
