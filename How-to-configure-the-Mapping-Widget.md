@@ -24,9 +24,11 @@ The only limit is the size of the SD card.
 The provided mktiles.cmd script is for windows users only.
 
 ### Required software
-you'll need:
+Waht you'll need:
 - [gmapcacther](https://github.com/heldersepu/GMapCatcher/releases) to download the tiles
 - [imagemagick](https://imagemagick.org/script/download.php) to process the tiles
+- [maps folder template](https://github.com/yaapu/FrskyTelemetryScript/files/3679843/horus_widget_maps.zip) with example layout and mktiles.cmd script
+
 
 ### Detailed configuration steps
 
