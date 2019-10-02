@@ -6,7 +6,7 @@ The following procedure explains how to download the required "offline" map tile
 
 For each flying site the pilot will have to download the mapping tiles required to "cover" the area that the widget will display.
 
-Up to 3 zoom levels are supported (max is -2)
+Up to 3 zoom levels are supported (max zoom level is -2)
 
 A typical setup would use zoom levels **-2, -1, 0**.
 
