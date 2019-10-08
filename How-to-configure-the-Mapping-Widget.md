@@ -82,6 +82,7 @@ folder structure should be something like
 ### Configuration
 
 The final steps are:
+- define a zoom toggle channel in the widget config menu.
 - define a screen toggle channel in the widget config menu, low is message history, mid is main screen, high is map view.
 - or assign page 5 to a widget screen the same way as 2 is used for message history, see [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) for more info.
 
