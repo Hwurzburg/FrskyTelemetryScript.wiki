@@ -40,6 +40,7 @@
 |11|Auto|YES|
 |12|RTL|YES|
 |13|Loiter|YES|
+|14|Takeoff|YES|
 |15|AvoidADSB|YES|
 |16|Guided|YES|
 |17|Initializing|YES|
@@ -49,6 +50,7 @@
 |21|Qland|YES|
 |22|QRTL|YES|
 |23|QAutotune|YES|
+|24|QAcro|YES|
 
 ### Rover
 
