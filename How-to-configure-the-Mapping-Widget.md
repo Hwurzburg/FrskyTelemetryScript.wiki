@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/30294218/65993331-4a553600-e491-11e9-94c5-acd237ef4455.png)
 
+[video setup instructions courtesy of Built from Home](https://youtu.be/yFuH0sIaQz4)
+
 ### Introduction to the Mapping Widget
 
 The following procedure explains how to download the required "offline" map tiles used by the Yaapu Mapping feature.
