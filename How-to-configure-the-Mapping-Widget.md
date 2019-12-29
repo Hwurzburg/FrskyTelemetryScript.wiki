@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/30294218/65993331-4a553600-e491-11e9-94c5-acd237ef4455.png)
 
-[video setup instructions courtesy of Built from Home](https://youtu.be/yFuH0sIaQz4)
+[video setup instructions courtesy of Built from Home](http://bit.ly/39n7R3C)
 
 ### Introduction to the Mapping Widget
 
