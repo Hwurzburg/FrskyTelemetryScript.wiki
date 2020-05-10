@@ -18,7 +18,6 @@ To switch between levels a radio channel must be assigned to the zoom toggle fun
 
 The basic steps are:
 - download tiles for the area at the required zoom level
-- process the tiles with mktiles.cmd
 - copy the tiles to the radio scard
 
 There are no limits to the number of sites and/or tiles that the widget can handle.
