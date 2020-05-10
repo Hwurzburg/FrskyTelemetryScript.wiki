@@ -2,6 +2,8 @@
 
 [video setup instructions courtesy of Built from Home](http://bit.ly/39n7R3C)
 
+**Note: tiles downloading and resizing is much simpler now please do not follow the steps in the video and read the wiki**
+
 ### Introduction to the Mapping Widget
 
 The following procedure explains how to download the required "offline" map tiles used by the Yaapu Mapping feature.
@@ -26,15 +28,14 @@ The only limit is the size of the SD card.
 The provided mktiles.cmd script is for windows users only.
 
 ### Required software
-Waht you'll need:
-- [gmapcacther](https://github.com/heldersepu/GMapCatcher/releases) to download the tiles
-- [imagemagick](https://imagemagick.org/script/download.php) to process the tiles
-- [maps folder template](https://github.com/yaapu/FrskyTelemetryScript/files/3679843/horus_widget_maps.zip) with example layout and mktiles.cmd script
-
+What you'll need:
+- Custom [gmapcacther](https://github.com/yaapu/GMapCatcher/releases) for Yaapu Maaping Widgets with integrated tiles resizing to 100x100
 
 ### Detailed configuration steps
 
 - run gmapcacther (More information in the GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md))
+- select a mapping provider, the default is Nokia Satellite (Here maps) a good alternative is Virtual Earth Satellite (bing maps).
+To switch provider follow the offical [GMapCatcher wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md#change-theme)
 
 - search your flying site location. 
 
@@ -58,22 +59,17 @@ The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/
 
 ![image](https://user-images.githubusercontent.com/30294218/66034442-8926d280-e509-11e9-946c-79ba9f9ee7fd.png)
 
-- go to the download folder " %UserProfile%/.GMapCatcher/sat_tiles/*" and copy zoom level folders 0,-1 and -2 to a temporary folder you'll use to resize the downloaded tiles.
-Let's assume your temp folder is %UserProfile%/temp.
+- go to the download folder `"%UserProfile%/.GMapCatcher/100x100/sat_tiles/*"` and copy the required zoom level folders ( in this example 0,-1 and -2) to your sd card `/SCRIPTS/YAAPU/MAPS/sat_tiles.`
 
-Now the downloaded tiles need to be resized to 100x100, the provided mktiles.cmd script uses imagemagick to do the resizing, it also processes the images to lower size and complexity.
-- copy mktiles.cmd to your temp folder %UserProfile%/temp
-- edit mktiles.cmd and set the correct path for imagemagick here
+**Note** if you selected the option 'Use different folder per map service' in the mapping provider [settings page](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md#change-theme) folder structure is slightly different.
 
-`set MAGICK="%ProgramFiles%\ImageMagick-7.0.8-Q16\magick.exe"`
+Example **without** the 'Use different folder per map service' option checked:
 
-change it to the path where imagemagick executable is installed
-- cd to %UserProfile%/temp folder
-- execute the mktiles.cmd script, all tiles will be resized to 100x100
+copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/111/222/333/s_444.png` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/111/222/333/s_444.png`
 
-**Warning** this step can require a substantial amount of time depending on the size of the selected area.
+Example **with** the 'Use different folder per map service' option checked:
 
-- copy the resized tiles from  %UserProfile%/temp to your sd card /SCRIPTS/YAAPU/MAPS/sat_tiles
+copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/111/222/333/s_444.png` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/111/222/333/s_444.png`
 
 folder structure should be something like
 
@@ -89,6 +85,3 @@ The final steps are:
 - or assign page 5 to a widget screen the same way as 2 is used for message history, see [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) for more info.
 
 ### Please make sure you have a valid GPS sensor in OpenTX telemetry page, if not please do a sensor discovery.
-
-**Note**
-While using the mapping feature you’ll notice that GPS coordinates sent by Ardupilot may show a “ghost” zigzag pattern on the map whereas the real correct path would be a line or a curve. This unwanted behavior is due to sampling of latitude and longitude at different time (up to 1sec) and is a limit of the current passthrough library, more info [here](https://discuss.ardupilot.org/t/frsky-passthrough-telemetry-wfq-packet-scheduler-proposal)
