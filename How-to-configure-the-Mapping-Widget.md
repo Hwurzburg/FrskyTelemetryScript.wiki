@@ -23,9 +23,6 @@ The basic steps are:
 There are no limits to the number of sites and/or tiles that the widget can handle.
 The only limit is the size of the SD card.
 
-**Note**
-The provided mktiles.cmd script is for windows users only.
-
 ### Required software
 What you'll need:
 - Custom [gmapcacther](https://github.com/yaapu/GMapCatcher/releases) for Yaapu Maaping Widgets with integrated tiles resizing to 100x100
