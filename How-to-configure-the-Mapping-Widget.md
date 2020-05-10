@@ -61,11 +61,15 @@ The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/
 
 Example **without** the 'Use different folder per map service' option checked:
 
-copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/111/222/333/s_444.png` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/111/222/333/s_444.png`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-2/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-2/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-1/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-1/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/*`
 
 Example **with** the 'Use different folder per map service' option checked:
 
-copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/111/222/333/s_444.png` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/111/222/333/s_444.png`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-2/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-2/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-1/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-1/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/*`
 
 folder structure should be something like
 
