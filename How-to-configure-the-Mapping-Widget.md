@@ -29,15 +29,13 @@ What you'll need:
 
 ### Detailed configuration steps
 
-- run gmapcacther (More information in the GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md))
-- select a mapping provider, the default is Nokia Satellite (Here maps) a good alternative is Virtual Earth Satellite (bing maps).
+- Run GMapCatcher (More information in the GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md))
+- GMapCatcher starts in "Offline" mode at zoom level 15. No tiles will be shown. Don't worry, we will fix that later.
+- Select a mapping provider, the default is Nokia Satellite (Here maps) a good alternative is Virtual Earth Satellite (bing maps).
 To switch provider follow the offical [GMapCatcher wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md#change-theme)
-
-- search your flying site location. 
-
-Assuming you'll use zoom levels -2,-1 and 0, do all the searching at zoom level 1, this will not download tiles for higher zoom levels (0,-1,-2) that you'll use for the widget.
-
-If you'd like to use lower zoom levels simply do the searching at 1 level lower than the one you'll use to fly.
+- Assuming you'll use zoom levels -2,-1 and 0, do all the searching after setting the zoom level to 1, this will not download tiles for higher zoom levels (0,-1,-2) that you'll use for the widget. If you'd like to use lower zoom levels simply do the searching at 1 level lower than the one you'll use to fly.
+- Enter your flying site location in the box. You can just enter the site's GPS coordinates and hit okay, or enter a location's name like "Old Settlers Park", or an address. 
+- Uncheck the "Offline"box to allow tiles to be downloaded as you browse, and the map shown.
 
 ![image](https://user-images.githubusercontent.com/30294218/65993442-8c7e7780-e491-11e9-91c3-a0fc79eb074c.png)
 
@@ -76,6 +74,12 @@ folder structure should be something like
 ![image](https://user-images.githubusercontent.com/30294218/65996652-1c272480-e498-11e9-90ec-28509b88dd3f.png)
 
 - power cycle the radio
+
+### Adding more locations
+
+Just repeat the above steps for a new location, copy the 100x100 sat_tiles directory again to the SD card, and just skip copying files with the same name, when asked to speed the process. Remember, if you move to a new location or zoom level while "online", GMapCatcher will load tiles as you move the map. This just clutters the tiles directory. No impact on function, just a house-keeping issue
+
+**Note** if incorrect tiles have been loaded by mistake (using a non-modified version of GMapCatcher, for example), you will need to delete the `"%UserProfile%/.GMapCatcher/sat_tiles/*"` directory since it caches the normal size tiles and the 100x100 size tiles will not be created
 
 ### Configuration
 
